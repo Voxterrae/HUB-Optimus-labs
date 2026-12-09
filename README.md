@@ -39,6 +39,8 @@ Die öffentliche Projektbeschreibung und die Vorführung sind kein kostenloses N
 
 ## Dokumentation und Mitwirkung
 
+- [Projektübersicht von HUB_Optimus](https://github.com/Voxterrae/HUB_Optimus/blob/main/docs/project/PUBLIC_PROJECT_MAP.md): Kernsystem, weitere Werkzeuge und Einstieg für Mitwirkende. Dieses Labor bleibt vom Kernsystem getrennt.
+
 - [Entwicklungsstand und Prüfnachweise](https://github.com/Voxterrae/HUB-Optimus-labs/issues/1)
 - [Offizielle FIT-Connect-Dokumentation zur Einreichungsprüfung](https://docs.fitko.de/fit-connect/docs/receiving/verification/)
 - Hinweise zu Verständlichkeit, Barrierefreiheit und Fehlerfällen sind willkommen. Bitte keine personenbezogenen Daten, Zugangsdaten oder echten Akten in GitHub einstellen.
