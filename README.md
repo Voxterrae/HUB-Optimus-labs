@@ -8,9 +8,9 @@ GovTech DE ist ein unabhängiges Vorhaben von Voxterrae / HUB_Optimus. Es ist ke
 
 ## Vorführung: Wohnsitz ummelden
 
-[![Technische Empfangsbestätigung zu einem synthetischen Vorgang in der Labordemo](assets/govtech-de-adresswechsel.png)](assets/govtech-de-adresswechsel.mp4)
+[![Technische Empfangsbestätigung zu einem synthetischen Vorgang in der Labordemo](assets/govtech-de-adresswechsel.png)](assets/govtech-de-adresswechsel.mp4?raw=true)
 
-[Video öffnen oder herunterladen (MP4, 58 s)](assets/govtech-de-adresswechsel.mp4) · [Textfassung der Vorführung (DE)](docs/govtech-de-adresswechsel-textfassung.md)
+[MP4 direkt fürs Smartphone öffnen oder herunterladen (58 s)](assets/govtech-de-adresswechsel.mp4?raw=true) · [Textfassung der Vorführung (DE)](docs/govtech-de-adresswechsel-textfassung.md)
 
 Die schematische Demo zeigt, wie ein synthetischer Antrag vom Bürgerportal zum simulierten Fachverfahren gelangt und wie die technische Empfangsbestätigung ins Portal zurückkehrt. Das spätere Ergebnis wird getrennt dargestellt. Keine Echtdaten, keine Behördenanbindung und kein FIT-Connect-Echtbetrieb.
 
